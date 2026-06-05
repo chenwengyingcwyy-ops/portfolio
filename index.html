@@ -1,0 +1,2584 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陈文赢 Chloe · 作品集</title>
+<meta name="description" content="陈文赢 Chloe — 内容运营 · 品牌策划 · 新媒体运营 · 作品集">
+<meta property="og:title" content="陈文赢 Chloe · 作品集">
+<meta property="og:description" content="内容运营 · 品牌策划 · 新媒体运营">
+<meta property="og:type" content="website">
+<style>
+/* ===== CSS Variables ===== */
+:root {
+  --color-primary: #FF6B35;
+  --color-primary-light: #FF8C5A;
+  --color-primary-dark: #E55A2B;
+  --color-accent: #2EC4B6;
+  --color-accent-dark: #25A89B;
+  --color-bg: #FAFAF7;
+  --color-bg-alt: #F2F2EE;
+  --color-text: #1A1A2E;
+  --color-text-light: #6B7280;
+  --color-text-muted: #9CA3AF;
+  --color-white: #FFFFFF;
+  --color-border: rgba(0,0,0,0.08);
+  --gradient-primary: linear-gradient(135deg, #FF6B35, #FF8C5A);
+  --gradient-hero: linear-gradient(135deg, #FF6B35 0%, #FF8C5A 40%, #FFB088 100%);
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 20px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 40px rgba(0,0,0,0.12);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --max-width: 1200px;
+  --nav-height: 68px;
+  --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ===== Reset & Base ===== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+a { text-decoration: none; color: inherit; transition: color var(--transition); }
+img { max-width: 100%; height: auto; display: block; }
+ul { list-style: none; }
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===== Navigation ===== */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-height);
+  z-index: 1000;
+  background: rgba(250,250,247,0.82);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border-bottom: 1px solid var(--color-border);
+  transition: box-shadow var(--transition);
+}
+.nav.scrolled { box-shadow: var(--shadow-sm); }
+.nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+.nav-logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: -0.3px;
+}
+.nav-logo span { color: var(--color-text); }
+.nav-links { display: flex; gap: 8px; }
+.nav-links a {
+  padding: 8px 18px;
+  border-radius: 100px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text-light);
+  transition: all var(--transition);
+}
+.nav-links a:hover { color: var(--color-primary); background: rgba(255,107,53,0.08); }
+.nav-links a.active { color: var(--color-white); background: var(--gradient-primary); }
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+  background: none;
+  border: none;
+}
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2.5px;
+  background: var(--color-text);
+  border-radius: 4px;
+  transition: all var(--transition);
+}
+.nav-toggle.active span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+.nav-toggle.active span:nth-child(2) { opacity: 0; }
+.nav-toggle.active span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+/* ===== Section base ===== */
+.section {
+  padding: 100px 0;
+}
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.section-tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  position: relative;
+}
+.section-tag::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: var(--gradient-primary);
+  border-radius: 4px;
+  margin: 10px auto 0;
+}
+.section-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: -0.5px;
+}
+.section-subtitle {
+  font-size: 1.05rem;
+  color: var(--color-text-light);
+  margin-top: 12px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== Hero ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: var(--nav-height);
+  background: var(--gradient-hero);
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  top: -200px;
+  right: -200px;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.06);
+  bottom: -100px;
+  left: -100px;
+}
+.hero .container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.hero-content { padding: 40px 0; }
+.hero-greeting {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.85);
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.hero-name {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--color-white);
+  line-height: 1.15;
+  margin-bottom: 6px;
+  letter-spacing: -1px;
+}
+.hero-name-sub {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 16px;
+}
+.hero-tagline {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 32px;
+  font-weight: 400;
+}
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 36px;
+  background: var(--color-white);
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 100px;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.hero-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+.hero-status { margin-bottom: 20px; }
+.hero-contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.contact-link {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.contact-link:hover { color: var(--color-white); }
+.contact-divider {
+  color: rgba(255,255,255,0.3);
+  font-size: 0.8rem;
+}
+.status-badge {
+  display: inline-block;
+  padding: 8px 24px;
+  background: rgba(255,255,255,0.2);
+  border: 1.5px solid rgba(255,255,255,0.4);
+  border-radius: 100px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-white);
+  backdrop-filter: blur(4px);
+}
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-img-placeholder {
+  width: 340px;
+  height: 420px;
+  border-radius: var(--radius-lg);
+  background: rgba(255,255,255,0.2);
+  border: 2px dashed rgba(255,255,255,0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 20px;
+  gap: 12px;
+}
+.hero-img-placeholder .icon { font-size: 3rem; }
+/* Geometric decorations */
+.hero-geo {
+  position: absolute;
+  z-index: 0;
+  opacity: 0.1;
+}
+.hero-geo-1 {
+  top: 20%;
+  left: 5%;
+  width: 80px;
+  height: 80px;
+  border: 3px solid var(--color-white);
+  border-radius: 50%;
+}
+.hero-geo-2 {
+  bottom: 15%;
+  right: 8%;
+  width: 60px;
+  height: 60px;
+  border: 3px solid var(--color-white);
+  transform: rotate(45deg);
+}
+.hero-geo-3 {
+  top: 60%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+}
+
+/* ===== About ===== */
+#about { background: var(--color-white); }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+.about-text h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.about-text p {
+  color: var(--color-text-light);
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+.about-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.about-info-item {
+  padding: 16px 20px;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-primary);
+}
+.about-info-label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+.about-info-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+.about-skills h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: var(--color-text);
+}
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.skill-tag {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  transition: all var(--transition);
+}
+.skill-tag:hover {
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+.skill-tag.accent:hover {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* ===== Projects ===== */
+#projects { background: var(--color-bg); }
+
+/* Project card */
+.project-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition);
+  margin-bottom: 40px;
+  border: 1px solid var(--color-border);
+}
+.project-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+.project-card-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  min-height: 400px;
+}
+.project-media {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-bg-alt);
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.project-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+.project-media-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 30px;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+.project-media-placeholder .icon { font-size: 2.8rem; opacity: 0.5; }
+.project-media-placeholder .hint {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  max-width: 240px;
+  line-height: 1.5;
+}
+/* Video placeholder */
+.video-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 30px;
+  text-align: center;
+  background: var(--color-bg-alt);
+  border: 2px dashed var(--color-border);
+  border-radius: 0;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.video-placeholder:hover {
+  border-color: var(--color-primary);
+  background: rgba(255,107,53,0.04);
+}
+.video-placeholder .play-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.6rem;
+  box-shadow: 0 4px 15px rgba(255,107,53,0.3);
+}
+.video-placeholder .label {
+  font-weight: 600;
+  color: var(--color-text);
+  font-size: 1rem;
+}
+.video-placeholder .hint {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  max-width: 260px;
+  line-height: 1.5;
+}
+/* Data cards inside project */
+.project-data {
+  display: flex;
+  gap: 12px;
+  padding: 20px 24px 0;
+  flex-wrap: wrap;
+}
+.project-data-item {
+  flex: 1;
+  min-width: 80px;
+  padding: 12px 16px;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  border-left: 3px solid var(--color-accent);
+}
+.project-data-num {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+.project-data-num .highlight {
+  color: var(--color-primary);
+}
+.project-data-label {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  margin-top: 2px;
+}
+.project-info {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.project-role {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.project-role-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 100px;
+  background: rgba(46,196,182,0.1);
+  color: var(--color-accent-dark);
+}
+.project-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+.project-brand {
+  font-size: 0.85rem;
+  color: var(--color-primary);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.project-desc {
+  font-size: 0.92rem;
+  color: var(--color-text-light);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+.project-highlights {
+  margin-bottom: 16px;
+}
+.project-highlight {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.88rem;
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+.project-highlight::before {
+  content: '✦';
+  position: absolute;
+  left: 0;
+  color: var(--color-primary);
+  font-size: 0.7rem;
+  top: 3px;
+}
+.highlight-kw {
+  display: inline-block;
+  color: var(--color-primary);
+  font-weight: 700;
+  background: rgba(255,107,53,0.08);
+  padding: 0 4px;
+  border-radius: 4px;
+}
+/* ===== Skills Matrix ===== */
+#skills { background: var(--color-white); }
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.skills-category {
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
+  transition: all var(--transition);
+  border: 1px solid var(--color-border);
+}
+.skills-category:hover {
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
+}
+.skills-cat-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.skills-cat-title .emoji { font-size: 1.2rem; }
+.skill-item { margin-bottom: 16px; }
+.skill-item:last-child { margin-bottom: 0; }
+.skill-item-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+.skill-bar {
+  height: 6px;
+  background: var(--color-border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.skill-bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  background: var(--gradient-primary);
+  width: 0%;
+  transition: width 1s ease;
+}
+.skill-bar-fill.accent {
+  background: linear-gradient(135deg, var(--color-accent), #5EDCD0);
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: var(--color-text);
+  color: var(--color-white);
+  padding: 80px 0 40px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 50px;
+  margin-bottom: 50px;
+}
+.footer-brand .nav-logo { font-size: 1.5rem; margin-bottom: 12px; display: block; }
+.footer-brand p {
+  color: rgba(255,255,255,0.55);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  max-width: 360px;
+}
+.footer-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 20px;
+}
+.footer-links a {
+  display: block;
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+  padding: 6px 0;
+  transition: color var(--transition);
+}
+.footer-links a:hover { color: var(--color-primary); }
+.footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+  transition: color var(--transition);
+}
+.footer-contact-item:hover { color: var(--color-white); }
+.footer-contact-item .icon { font-size: 1.1rem; width: 24px; text-align: center; }
+.footer-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 14px 32px;
+  background: var(--gradient-primary);
+  color: var(--color-white);
+  font-weight: 600;
+  border-radius: 100px;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.footer-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255,107,53,0.3);
+}
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 24px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.35);
+}
+
+/* ===== Animations ===== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.fade-in-left {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+.fade-in-right {
+  opacity: 0;
+  transform: translateX(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger children */
+.stagger-children > * { transition-delay: calc(var(--i, 0) * 0.1s); }
+
+/* Count-up number animation */
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.count-up {
+  animation: countUp 0.6s ease forwards;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .project-card-inner { grid-template-columns: 1fr; }
+  .project-media { min-height: 220px; }
+  .skills-grid { grid-template-columns: 1fr 1fr; }
+  .dashboard-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  html { font-size: 15px; }
+  .nav-links {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background: rgba(250,250,247,0.96);
+    backdrop-filter: blur(16px);
+    flex-direction: column;
+    padding: 20px;
+    gap: 4px;
+    border-bottom: 1px solid var(--color-border);
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: all var(--transition);
+  }
+  .nav-links.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .nav-toggle { display: flex; }
+  .hero .container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+  .hero-name { font-size: 2.6rem; }
+  .hero-img-placeholder { width: 220px; height: 280px; }
+  .hero-image { order: -1; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-info { grid-template-columns: 1fr; }
+  .section { padding: 60px 0; }
+  .section-title { font-size: 1.8rem; }
+  .project-data { padding: 16px 16px 0; }
+  .project-data-item { min-width: 70px; padding: 10px 12px; }
+  .project-info { padding: 20px; }
+  .skills-grid { grid-template-columns: 1fr; }
+  .dashboard-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .dashboard-num { font-size: 2rem; }
+  .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+  .hero-geo { display: none; }
+}
+@media (max-width: 480px) {
+  .dashboard-grid { grid-template-columns: 1fr 1fr; }
+}
+
+
+/* ===== Highlight System ===== */
+.hl-kw {
+  display: inline-block;
+  color: var(--color-primary);
+  font-weight: 700;
+  background: rgba(255,107,53,0.1);
+  padding: 0 6px;
+  border-radius: 4px;
+}
+.hl-accent {
+  display: inline-block;
+  color: var(--color-accent-dark);
+  font-weight: 600;
+  background: rgba(46,196,182,0.08);
+  padding: 0 4px;
+  border-radius: 3px;
+}
+.hl-motto {
+  color: var(--color-primary-dark);
+  font-weight: 800;
+  font-size: 1.1em;
+  letter-spacing: 1px;
+}
+
+
+
+
+/* ===== Detail Box ===== */
+.project-detail-box {
+  background: var(--color-white);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  padding: 28px 32px 32px;
+  margin-top: -40px;
+  margin-bottom: 40px;
+  border: 1px solid var(--color-border);
+  border-top: none;
+  box-shadow: var(--shadow-sm);
+}
+.detail-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--color-primary);
+  background: rgba(255,107,53,0.08);
+  padding: 5px 14px;
+  border-radius: 100px;
+  margin-bottom: 24px;
+}
+.detail-chunk {
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+.detail-chunk:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.detail-h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--color-text);
+}
+.detail-chunk p {
+  color: var(--color-text-light);
+  font-size: 0.92rem;
+  line-height: 1.8;
+}
+/* Flow */
+.detail-flow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 16px 0;
+  flex-wrap: wrap;
+}
+.dflow-step {
+  flex: 1;
+  min-width: 80px;
+  text-align: center;
+  padding: 14px 10px;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-primary);
+}
+.dflow-icon { font-size: 1.3rem; margin-bottom: 4px; }
+.dflow-title { font-size: 0.85rem; font-weight: 700; color: var(--color-text); }
+.dflow-sub { font-size: 0.7rem; color: var(--color-text-muted); margin-top: 3px; line-height: 1.4; }
+.dflow-arrow { font-size: 1.2rem; color: var(--color-primary); font-weight: 300; flex-shrink: 0; }
+/* Detail grid */
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+.dgrid-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.dgrid-label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .project-detail-box { padding: 20px; }
+  .detail-flow { flex-direction: column; align-items: stretch; }
+  .dflow-arrow { transform: rotate(90deg); text-align: center; }
+  .detail-grid { grid-template-columns: 1fr; }
+}
+/* Detail flow - branch layout */
+.dflow-highlight {
+  border-left-color: var(--color-accent) !important;
+  background: rgba(46,196,182,0.06) !important;
+}
+.dflow-highlight .dflow-title { color: var(--color-accent-dark); }
+.dflow-branch {
+  width: 100%;
+  margin-top: 0;
+}
+.dflow-branch .branch-items {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 14px;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-primary);
+}
+.branch-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.branch-icon { font-size: 1.2rem; }
+.branch-text { font-size: 0.85rem; font-weight: 700; color: var(--color-text); }
+.branch-arrow2 { font-size: 1rem; color: var(--color-text-muted); }
+.branch-outcomes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.branch-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.tag-mental { background: rgba(46,196,182,0.1); color: var(--color-accent-dark); }
+.tag-material { background: rgba(255,107,53,0.1); color: var(--color-primary-dark); }
+
+.detail-footer {
+  margin-top: 20px;
+  padding-top: 16px;
+  text-align: center;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.peak-overview {
+  display: flex;
+  gap: 10px;
+}
+.peak-over-item {
+  flex: 1;
+  min-width: 0;
+}
+.peak-over-item img {
+  border-radius: 5px;
+}
+.peak-apps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  max-width: 90%;
+  margin: 0 auto;
+}
+.peak-app-item img {
+  border-radius: 5px;
+}
+
+
+
+.result-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.result-card {
+  text-align: center;
+  padding: 20px 12px;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-primary);
+}
+.result-num {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  line-height: 1.3;
+}
+.result-label {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  margin-top: 4px;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+  .result-cards { grid-template-columns: repeat(2, 1fr); }
+}
+.copy-showcase {
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+  padding: 20px 24px;
+  line-height: 1.8;
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+.copy-headline {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+.copy-intro { font-weight: 600; }
+.copy-quote {
+  font-style: italic;
+  color: var(--color-text-light);
+  padding: 12px 16px;
+  background: rgba(255,107,53,0.05);
+  border-left: 3px solid var(--color-primary);
+  margin: 12px 0;
+  border-radius: 0 6px 6px 0;
+}
+.copy-benefits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 12px 0;
+}
+.copy-benefit {
+  background: rgba(46,196,182,0.06);
+  padding: 10px 14px;
+  border-radius: 6px;
+  border-left: 3px solid var(--color-accent);
+  font-size: 0.85rem;
+}
+.benefit-icon { margin-right: 4px; }
+.benefit-label { font-weight: 700; color: var(--color-accent-dark); }
+.copy-section-title {
+  font-weight: 700;
+  margin: 16px 0 8px;
+  color: var(--color-text);
+}
+.copy-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.copy-topic {
+  padding: 8px 14px;
+  background: rgba(255,107,53,0.04);
+  border-radius: 6px;
+  border-left: 3px solid var(--color-primary-light);
+  font-size: 0.85rem;
+}
+.topic-tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 100px;
+  background: var(--gradient-primary);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  margin-right: 8px;
+  letter-spacing: 0.5px;
+}
+.copy-footer-line {
+  text-align: center;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin-top: 16px;
+  font-size: 0.95rem;
+}
+.diagnosis-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.diagnosis-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 18px;
+  background: rgba(255,107,53,0.04);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-primary);
+}
+.diag-num {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  min-width: 24px;
+}
+.diag-content { display: flex; flex-direction: column; gap: 2px; }
+.diag-title { font-weight: 700; color: var(--color-text); font-size: 0.9rem; }
+.diag-desc { font-size: 0.85rem; color: var(--color-text-light); }
+.strategy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.strategy-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px;
+  background: rgba(46,196,182,0.04);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-accent);
+}
+.strategy-icon { font-size: 1.2rem; flex-shrink: 0; }
+.strategy-text { font-size: 0.85rem; line-height: 1.6; color: var(--color-text-light); }
+@media (max-width: 768px) {
+  .copy-benefits { grid-template-columns: 1fr; }
+  .strategy-grid { grid-template-columns: 1fr; }
+}
+.poster-showcase {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.poster-item {
+  flex: 0 1 200px;
+}
+.poster-item img {
+  border-radius: 5px;
+}
+@media (max-width: 768px) {
+  .poster-item { flex: 0 1 45%; }
+}
+.peak-sub-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+/* old peak-grid classes replaced above */
+.fate-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+.fate-item {
+  border-radius: 6px;
+  overflow: hidden;
+}
+.fate-item img {
+  aspect-ratio: 3/2;
+  object-fit: cover;
+}
+@media (max-width: 768px) {
+  .peak-overview { flex-direction: column; }
+  .peak-apps { grid-template-columns: repeat(3, 1fr); max-width:100%; }
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+/* old peak-grid classes replaced above */
+.fate-grid { grid-template-columns: repeat(3, 1fr); gap:6px; }
+}
+.chat-desc {
+  margin-top: 16px;
+  padding: 16px 20px;
+  background: rgba(46,196,182,0.04);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-accent);
+  font-size: 0.9rem;
+  color: var(--color-text-light);
+  line-height: 1.8;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Detail section labels */
+.detail-section-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+/* Detail grids */
+.detail-grid-pack {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 14px;
+}
+.detail-grid-value {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 14px;
+}
+.dgrid-item-wide {
+  grid-column: 1 / -1;
+}
+@media (max-width: 768px) {
+  .detail-grid-pack { grid-template-columns: 1fr; }
+  .detail-grid-value { grid-template-columns: 1fr; }
+}
+
+/* ===== Project Filter ===== */
+.project-filter {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+  position: sticky;
+  top: 80px;
+  z-index: 100;
+  padding: 10px 16px;
+  transition: all 0.3s ease;
+}
+.project-filter.scrolled {
+  background: rgba(250,250,247,0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 100px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+  padding: 6px 12px;
+  max-width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+.project-filter.scrolled .filter-btn {
+  padding: 6px 14px;
+  font-size: 0.78rem;
+}
+.filter-btn {
+  padding: 8px 20px;
+  border: 1.5px solid var(--color-border);
+  background: var(--color-white);
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-light);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: var(--font-sans);
+}
+.filter-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+.filter-btn.active {
+  background: var(--gradient-primary);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 2px 8px rgba(255,107,53,0.25);
+}
+.project-card {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.project-card.hidden {
+  display: none;
+}
+
+/* ===== Project Dividers ===== */
+.proj-div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 0 10px;
+  margin: 52px 0 0;
+  position: relative;
+}
+.proj-div-num {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  min-width: 28px;
+}
+.proj-div-cat {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  min-width: 96px;
+}
+.proj-div-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(0,0,0,0.06);
+}
+.proj-div-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text);
+  text-align: right;
+  max-width: 320px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 640px) {
+  .proj-div { flex-wrap: wrap; gap: 6px; }
+  .proj-div-title { max-width: 100%; white-space: normal; }
+  .proj-div-line { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== Navigation ===== -->
+<nav class="nav" id="navbar">
+  <div class="container">
+    <a href="#hero" class="nav-logo">陈文赢<span>作品集</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">关于</a>
+      <a href="#projects">项目作品</a>
+      <a href="#skills">技能</a>
+      <a href="#footer">联系</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="hero">
+
+  <div class="container">
+    <div class="hero-content">
+      <p class="hero-greeting">👋 你好，我是</p>
+      <h1 class="hero-name">陈文赢</h1>
+      <p class="hero-name-sub">Chloe Chen</p>
+      <p class="hero-tagline">西交利物浦大学 · 传播学本硕</p>
+      <div class="hero-status">
+        <span class="status-badge">📍 离职 · 随时到岗</span>
+      </div>
+      <div class="hero-contact">
+        <a href="mailto:chenwengyingcwyy@gmail.com" class="contact-link">✉️ chenwengyingcwyy@gmail.com</a>
+        <span class="contact-divider">/</span>
+        <a href="tel:+8617715393573" class="contact-link">📞 177-1539-3573</a>
+      </div>
+      <a href="#projects" class="hero-cta">探索作品 →</a>
+    </div>
+    <div class="hero-image">
+      <div style="background:white;padding:12px 12px 50px 12px;border-radius:8px;box-shadow:0 12px 40px rgba(0,0,0,0.2);transform:rotate(-2deg);max-width:340px;width:100%;transition:transform 0.3s ease;">
+        <img src="chloe-photo.png" alt="陈文赢 Chloe Chen" style="width:100%;display:block;border-radius:2px;aspect-ratio:3/4;object-fit:cover;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-tag">About</span>
+      <h2 class="section-title">关于我</h2>
+      <p class="section-subtitle">我的工作信条在于：责任 · 内驱 · 增长</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-text fade-in-left">
+        <h3>一个靠<span class="hl-accent">营销思维</span>讲故事的<span class="hl-accent">传播人</span></h3>
+        <p>
+          我的工作信条在于：<span class="hl-motto">责任 · 内驱 · 增长</span>。
+          习惯从<span class="hl-kw">业务目标出发倒推内容策略</span>，
+          关注内容如何真正<span class="hl-kw">影响用户决策</span>。
+          在团队里习惯扮演<span class="hl-kw">"粘合剂"</span>的角色——
+          遇到推进卡壳，会退一步找问题本质，
+          从各方的真实利益出发<span class="hl-kw">重新对齐目标</span>。
+          比起单纯完成自己那一块，更在意<span class="hl-kw">整件事能不能真正落地</span>。
+        </p>
+        <p>
+          <span class="hl-accent">内容观察者</span>——
+          刷 <span class="hl-kw">小红书</span> 留意笔记结构与互动率，
+          听 <span class="hl-kw">播客</span> 分析选题逻辑与节奏，
+          看 <span class="hl-kw">电影</span> 拆解叙事钩子与镜头语言。
+          这些习惯长期滋养我的内容判断力。
+          生活中也喜欢跟随季节参与 <span class="hl-accent">户外运动</span>，
+          保持对生活本身的感知。
+        </p>
+        <div class="about-info">
+          <div class="about-info-item">
+            <div class="about-info-label">年龄</div>
+            <div class="about-info-value">25岁 · 2025届</div>
+          </div>
+          <div class="about-info-item">
+            <div class="about-info-label">MBTI</div>
+            <div class="about-info-value">ENFJ</div>
+          </div>
+          <div class="about-info-item">
+            <div class="about-info-label">学历</div>
+            <div class="about-info-value">本科 & 硕士</div>
+          </div>
+          <div class="about-info-item">
+            <div class="about-info-label">学校</div>
+            <div class="about-info-value">西交利物浦大学</div>
+          </div>
+          <div class="about-info-item" style="grid-column: 1 / -1;">
+            <div class="about-info-label">专业</div>
+            <div class="about-info-value">传播学 · 品牌与内容方向</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-skills fade-in-right">
+        <h4>🧰 技能标签</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">🎬 剪辑 PR</span>
+          <span class="skill-tag">🎬 剪辑 DaVinci</span>
+          <span class="skill-tag">🎬 剪映</span>
+          <span class="skill-tag">🎨 设计 Ai</span>
+          <span class="skill-tag">🎨 设计 Canva</span>
+          <span class="skill-tag">📊 数据 八爪鱼</span>
+          <span class="skill-tag">📊 数据 SPSS</span>
+          <span class="skill-tag">📐 排版 秀米</span>
+          <span class="skill-tag">🤖 AIGC MJ</span>
+          <span class="skill-tag">🤖 AIGC Stable Diffusion</span>
+          <span class="skill-tag">🤖 AIGC Nanobanana</span>
+          <span class="skill-tag">🤖 Claude Code</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Projects ===== -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="project-filter" id="projectFilter">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="video">🎬 视频制作</button>
+      <button class="filter-btn" data-filter="content">📱 内容运营</button>
+      <button class="filter-btn" data-filter="design">🎨 品牌设计</button>
+      <button class="filter-btn" data-filter="marketing">📋 营销策划</button>
+      <button class="filter-btn" data-filter="event">🧘 活动策划</button>
+    </div>
+
+    <div class="section-header fade-in">
+      <span class="section-tag">Portfolio</span>
+      <h2 class="section-title">项目作品</h2>
+    </div>
+
+    <div class="proj-div" style="border-top:3px solid #8B5CF6;">
+      <span class="proj-div-num" style="color:#8B5CF6;">01</span>
+      <span class="proj-div-cat">🎬 视频制作</span>
+      <div class="proj-div-line"></div>
+      <span class="proj-div-title">「命 | Fate」— 视频采访 × 女性疗愈沙龙</span>
+    </div>
+
+    <!-- Project 01: 命 Fate -->
+    <div class="project-card fade-in-up" data-category="video event">
+      <div class="project-card-inner" style="grid-template-columns: 1fr 1.3fr;">
+        <div class="project-info">
+          <div class="project-data">
+            <div class="project-data-item">
+              <div class="project-data-num">60<span class="highlight">+</span></div>
+              <div class="project-data-label">新客获取</div>
+            </div>
+            <div class="project-data-item">
+              <div class="project-data-num">10<span class="highlight">+</span></div>
+              <div class="project-data-label">高价值客户转化</div>
+            </div>
+          </div>
+          <div class="project-role">
+            <span class="project-role-tag">编导</span>
+            <span class="project-role-tag">活动策划</span>
+          </div>
+          <h3 class="project-title">「<span class="hl-kw">命 | Fate</span>」— 视频采访 × 女性疗愈沙龙</h3>
+          <p class="project-brand">学术实践项目</p>
+          <p class="project-desc">
+            从 <span class="hl-kw">研究问题</span> 出发，以影像访谈探索玄学在现代都市中的<span class="hl-kw">「心理按摩」</span>价值，再将研究发现<span class="hl-kw">转化为线下商业场景</span>——打造女性疗愈主题沙龙，实现从内容到商业的<span class="hl-kw">完整闭环</span>。
+          </p>
+          <div class="project-highlights">
+            <div class="project-highlight"><span class="highlight-kw">🎬 道士人物纪录片</span>：跟拍专业道士主人公，呈现「命」的人文温度</div>
+            <div class="project-highlight"><span class="highlight-kw">🔄 研究→商业闭环</span>：从学术洞察到线下沙龙，完成内容价值到商业价值的转化</div>
+            <div class="project-highlight"><span class="highlight-kw">🧘 女性疗愈沙龙</span>：60+ 新客 · 10+ 高价值客户转化 · 异业合作拓展</div>
+            <div class="project-highlight"><span class="highlight-kw">📋 标准化 SOP</span>：从活动流程到合作模式，形成可复制的运营体系</div>
+          </div>
+        </div>
+        <div class="project-media" style="order: -1;background:#000;">
+          <video controls playsinline preload="metadata" poster="命-cover.png" style="width:100%;height:100%;object-fit:contain;background:#000;max-height:450px;">
+            <source src="命.mp4" type="video/mp4">
+            您的浏览器不支持视频播放
+          </video>
+        </div>
+      </div>
+    </div>
+    
+        <!-- Detail: 全案拆解 -->
+    <div class="project-detail-box" style="background:#FAFAF8;border:1px solid rgba(26,26,26,0.1);border-top:none;font-family:'Georgia','Noto Sans SC','PingFang SC',serif;">
+      <div class="detail-tag" style="background:rgba(26,26,26,0.06);color:#1A1A1A;">📋 从影像到商业</div>
+      
+      <div class="detail-chunk">
+        <h4 class="detail-h4" style="color:#1A1A1A;">🎬 纪录片 —— 一位专业道士的「命」视角</h4>
+        <p style="color:rgba(26,26,26,0.7);">
+          以 <span style="font-weight:700;color:#1A1A1A;">纪录片式跟拍</span> 的手法，聚焦一位<span style="font-weight:700;color:#1A1A1A;">专业道士主人公</span>（<span style="color:rgba(26,26,26,0.5);font-weight:500;">东玄·西秘™</span>），从他的视角出发，讲述他如何看待「命」、如何通过科仪法事为信众提供精神慰藉、以及他对现代人寻求玄学咨询背后心理需求的观察。镜头跟随他的日常——从坛场布置到与信众交流——呈现一个<span style="font-weight:700;color:#1A1A1A;">真实、克制、去猎奇化</span>的道士肖像，让观者看到「命」背后的人文温度而非神秘色彩。
+        </p>
+      </div>
+      
+      <div class="detail-chunk">
+        <h4 class="detail-h4" style="color:#1A1A1A;">🧘 女性疗愈沙龙 —— 从研究到商业转化</h4>
+        <p style="color:rgba(26,26,26,0.7);">
+          研究发现，都市女性对「心理按摩」存在强烈的隐性需求。以此为契机，<span style="font-weight:700;color:#1A1A1A;">将研究洞察转化为线下商业场景</span>——策划并落地女性疗愈主题沙龙，融合冥想、塔罗、故事分享等环节，构建安全的情绪释放空间。活动不仅实现 <span style="font-weight:700;color:#1A1A1A;">60+ 新客获取</span>、<span style="font-weight:700;color:#1A1A1A;">10+ 高价值客户转化</span>，更拓展了与女子健身房等品牌的异业合作，形成<span style="font-weight:700;color:#1A1A1A;">可复制的标准化 SOP</span>。
+        </p>
+      </div>
+      
+      <div class="detail-chunk">
+        <h4 class="detail-h4" style="color:#1A1A1A;">🖼️ 活动现场记录</h4>
+        <div class="fate-grid">
+          <div class="fate-item"><img src="命1.jpg" style="width:100%;display:block;border-radius:6px;"></div>
+          <div class="fate-item"><img src="命2.jpg" style="width:100%;display:block;border-radius:6px;"></div>
+          <div class="fate-item"><img src="命3.jpg" style="width:100%;display:block;border-radius:6px;"></div>
+          <div class="fate-item"><img src="命4.jpg" style="width:100%;display:block;border-radius:6px;"></div>
+          <div class="fate-item"><img src="命5.jpg" style="width:100%;display:block;border-radius:6px;"></div>
+          <div class="fate-item"><img src="命6.jpg" style="width:100%;display:block;border-radius:6px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-div" style="border-top:3px solid #FF6B35;">
+      <span class="proj-div-num" style="color:#FF6B35;">02</span>
+      <span class="proj-div-cat">🎬 视频制作</span>
+      <div class="proj-div-line"></div>
+      <span class="proj-div-title">NOP+ 带你逛苏州 · 智能驾驶直播</span>
+    </div>
+
+    <!-- Project 02: NOP+ 直播 -->
+    <div class="project-card fade-in-up" data-category="video">
+      <div class="project-card-inner" style="grid-template-columns: 1.3fr 1fr;">
+        <div class="project-media" style="background:#000;">
+          <video controls playsinline preload="metadata" poster="nop-live-cover.png" style="width:100%;height:100%;object-fit:contain;background:#000;max-height:450px;">
+            <source src="nop-plus-suzhou-live.mp4" type="video/mp4">
+            您的浏览器不支持视频播放
+          </video>
+        </div>
+
+
+        <div class="project-info">
+          <div class="project-data">
+            <div class="project-data-item">
+              <div class="project-data-num">6<span class="highlight">W+</span></div>
+              <div class="project-data-label">直播观看人数</div>
+            </div>
+            <div class="project-data-item">
+              <div class="project-data-num"><span class="highlight">1h17</span>min</div>
+              <div class="project-data-label">直播时长</div>
+            </div>
+            <div class="project-data-item">
+              <div class="project-data-num"><span class="highlight">2,000</span>+</div>
+              <div class="project-data-label">全国 leads 数</div>
+            </div>
+          </div>
+          <div class="project-role">
+            <span class="project-role-tag">策划</span>
+            <span class="project-role-tag">执行</span>
+            <span class="project-role-tag">出镜</span>
+          </div>
+          <h3 class="project-title">NOP+ 带你逛苏州 · 智能驾驶直播</h3>
+          <p class="project-brand" style="margin-top:4px;">📌 直播片段节选 <span style="font-weight:400;color:var(--color-text-muted);font-size:0.8rem;">— 点击左侧视频播放</span></p>
+          <p class="project-brand">蔚来 NIO · 实习项目</p>
+          <p class="project-desc">
+            以<span class="highlight-kw">「油车老司机 vs 电车新手司机」</span>双视角反差设定制造话题吸引力，选取苏州古城区最复杂路况进行智能驾驶实测。产品体验经理现场答疑，首次在直播间呈现<span class="highlight-kw">激光雷达点云</span>画面。全程贯穿<span class="highlight-kw">阶梯式内容策略</span>：基础操作展示 → 功能与技术原理 → 专业科普（智驾级别标准、L2-L5分级）→ 用户视角真实体验 → 油电车成本对比 → 科技压轴，层层递进引导用户从<span class="highlight-kw">认知到决策</span>。
+          </p>
+          <div class="project-highlights">
+            <div class="project-highlight"><span class="highlight-kw">话题驱动</span>：双视角反差 + 复杂路况实测，开播即抓住用户注意力</div>
+            <div class="project-highlight"><span class="highlight-kw">阶梯式内容</span>：从基础操作到技术原理到科技压轴，零基础观众也能跟完全程</div>
+            <div class="project-highlight"><span class="highlight-kw">用户视角</span>：女性车主切入换电站/充电桩真实体验 + 油电全面对比→置换策略</div>
+            <div class="project-highlight"><span class="highlight-kw">专业势能</span>：产品经理答疑 + 激光雷达点云首秀，建立技术可信度</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-div" style="border-top:3px solid #F59E0B;">
+      <span class="proj-div-num" style="color:#F59E0B;">03</span>
+      <span class="proj-div-cat">🎬 视频制作</span>
+      <div class="proj-div-line"></div>
+      <span class="proj-div-title">「破风」— 蔚来 × Specialized 跨界车主故事片</span>
+    </div>
+
+    <!-- Project 03: 破风 -->
+    <div class="project-card fade-in-up" data-category="video">
+      <div class="project-card-inner">
+        <div class="project-media" style="background:#000;">
+          <video controls playsinline preload="metadata" poster="破风-cover.png" style="width:100%;height:100%;object-fit:contain;background:#000;max-height:450px;">
+            <source src="破风.mp4" type="video/mp4">
+            您的浏览器不支持视频播放
+          </video>
+        </div>
+        <div class="project-info">
+          <div class="project-data">
+            <div class="project-data-item" style="grid-column:1/-1;">
+              <div class="project-data-num"><span class="highlight">21</span>W+</div>
+              <div class="project-data-label">全网播放量</div>
+            </div>
+          </div>
+          <div class="project-role">
+            <span class="project-role-tag">策划</span>
+            <span class="project-role-tag">编导</span>
+          </div>
+          <h3 class="project-title">「<span class="hl-kw">破风</span>」— 蔚来 × Specialized 跨界车主故事片</h3>
+          <p class="project-brand">蔚来 NIO × 闪电 Specialized · 实习项目</p>
+          <p class="project-desc">
+            以 <span class="hl-kw">「4+2｜电车+骑行」</span> 绿色出行理念为内核，通过双料车主的<span class="hl-kw">第一人称视角</span>，在骑行与驾驶的镜头切换中，自然串联起两个品牌的生活方式共鸣。全片采用<span class="hl-kw">纪实跟拍手法</span>，以骑行节奏控制叙事呼吸，用速度感的镜头语言传递品牌态度，而非生硬的产品植入。
+          </p>
+          <div class="project-highlights">
+            <div class="project-highlight"><span class="highlight-kw">双品牌共鸣</span>：从个人热爱出发，骑行×驾驶双线叙事，品牌态度自然流露</div>
+            <div class="project-highlight"><span class="highlight-kw">纪实跟拍</span>：以骑行节奏控制叙事呼吸，真实感强，避免广告感</div>
+            <div class="project-highlight"><span class="highlight-kw">动态镜头语言</span>：速度感运镜 + 自然转场，让绿色出行理念可感知</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-div" style="border-top:3px solid #EF4444;">
+      <span class="proj-div-num" style="color:#EF4444;">04</span>
+      <span class="proj-div-cat">🎬 视频制作</span>
+      <div class="proj-div-line"></div>
+      <span class="proj-div-title">「乘风破浪的妈妈」— 母亲节特辑</span>
+    </div>
+
+    <!-- Project 04: 乘风破浪的妈妈 -->
+    <div class="project-card fade-in-up" data-category="video">
+      <div class="project-card-inner" style="grid-template-columns: 1fr 1.3fr;">
+        <div class="project-info">
+          <div class="project-data">
+            <div class="project-data-item" style="grid-column:1/-1;">
+              <div class="project-data-num"><span class="highlight">38</span>W+</div>
+              <div class="project-data-label">全网播放量</div>
+            </div>
+          </div>
+          <div class="project-role">
+            <span class="project-role-tag">策划</span>
+            <span class="project-role-tag">编导</span>
+          </div>
+          <h3 class="project-title">「<span class="hl-kw">乘风破浪的妈妈</span>」— 母亲节特辑</h3>
+          <p class="project-brand">蔚来 NIO · 实习项目</p>
+          <p class="project-desc">
+            以 <span class="hl-kw">「第三空间」社会学理论</span> 为叙事骨架，将蔚来 ES8 的车内空间重新定义为母女之间<span class="hl-kw">情感流动的缓冲地带</span>。全片采用 <span class="hl-kw">双线并行叙事</span> 结构——女儿驶向帆船基地的<span class="hl-accent">成长路径</span> × 母亲在事业与家庭间的<span class="hl-accent">角色切换</span>——在车内的封闭空间中完成两条叙事线索的<span class="hl-kw">情感交汇</span>。镜头在车外（帆船／基地）与车内（对话／陪伴）之间交替，用空间的转换隐喻关系的温度变化。
+          </p>
+          <div class="project-highlights">
+            <div class="project-highlight"><span class="highlight-kw">理论叙事化</span>：「第三空间」从抽象社会学概念转化为可感知的画面语言</div>
+            <div class="project-highlight"><span class="highlight-kw">双线并行结构</span>：女儿成长路径 × 母亲角色切换，在车内空间完成情感交汇</div>
+            <div class="project-highlight"><span class="highlight-kw">空间即情感</span>：车外广阔世界 ↔ 车内亲密对话，用空间的对比牵引情绪节奏</div>
+          </div>
+        </div>
+        <div class="project-media" style="order: -1;background:#000;">
+          <video controls playsinline preload="metadata" poster="乘风破浪的妈妈-cover.png" style="width:100%;height:100%;object-fit:contain;background:#000;max-height:450px;">
+            <source src="乘风破浪的妈妈.mp4" type="video/mp4">
+            您的浏览器不支持视频播放
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-div" style="border-top:3px solid #2EC4B6;">
+      <span class="proj-div-num" style="color:#2EC4B6;">05</span>
+      <span class="proj-div-cat">📱 内容运营</span>
+      <div class="proj-div-line"></div>
+      <span class="proj-div-title">播客招募内容优化</span>
+    </div>
+
+    <!-- Project 05: 播客招募内容优化 -->
+    <div class="project-card fade-in-up" data-category="content">
+      <div class="project-card-inner" style="grid-template-columns: 1fr 1.3fr;">
+        <div class="project-info">
+          <div class="project-role">
+            <span class="project-role-tag">内容优化</span>
+            <span class="project-role-tag">文案策划</span>
+          </div>
+          <h3 class="project-title"><span class="hl-kw">播客招募</span>内容优化</h3>
+          <p class="project-brand">兼职项目</p>
+          <p class="project-desc">
+            基于 <span class="hl-kw">用户路径分析</span> + <span class="hl-kw">30+ 条真实反馈</span> 量化分析，对播客招募文案与视觉物料进行系统性优化。从用户痛点出发<span class="hl-kw">重构信息层级</span>，输出优化报告并执行落地，提升招募转化率。
+          </p>
+          <div class="project-highlights">
+            <div class="project-highlight"><span class="highlight-kw">📊 数据驱动</span>：用户路径分析 + 30+ 条反馈量化，策略有据可依</div>
+            <div class="project-highlight"><span class="highlight-kw">✍️ 文案重构</span>：从用户痛点出发重构信息层级，提升决策效率</div>
+            <div class="project-highlight"><span class="highlight-kw">🔄 视觉同步升级</span>：文案 + 视觉物料同步迭代，形成完整转化链路</div>
+          </div>
+        </div>
+        <div class="project-media" style="order: -1;background:var(--color-bg-alt);padding:20px;display:flex;align-items:center;justify-content:center;">
+          <img src="文案.png" alt="播客招募优化方案" style="width:100%;display:block;border-radius:6px;max-width:90%;">
+        </div>
+      </div>
+    </div>
+	    <!-- Detail: 文案优化全案 -->
+	    <div class="project-detail-box">
+	      <div class="detail-tag">📋 文案优化全案</div>
+
+
+
+
+
+	      <div class="detail-chunk" style="border-bottom:none;">
+	        <h4 class="detail-h4">✨ 优化策略</h4>
+	        <div class="strategy-grid">
+	          <div class="strategy-item">
+	            <span class="strategy-icon">📱</span>
+	            <span class="strategy-text"><span class="hl-kw">入口升级</span>：放大二维码 + 醒目标注「扫码报名」，降低行动门槛</span>
+	          </div>
+	          <div class="strategy-item">
+	            <span class="strategy-icon">📋</span>
+	            <span class="strategy-text"><span class="hl-kw">信息补全</span>：明示「约90分钟 · 支持线上/线下」，覆盖异地嘉宾</span>
+	          </div>
+	          <div class="strategy-item">
+	            <span class="strategy-icon">🎯</span>
+	            <span class="strategy-text"><span class="hl-kw">话题引导</span>：提供三类话题菜单（脑洞流/经历流/自由麦），降低开口门槛</span>
+	          </div>
+	          <div class="strategy-item">
+	            <span class="strategy-icon">💡</span>
+	            <span class="strategy-text"><span class="hl-kw">利益前置</span>：四维权益以视觉卡片呈现，一眼扫完你能得到什么</span>
+	          </div>
+	        </div>
+	      </div>
+
+	  <div class="detail-chunk">
+	        <h4 class="detail-h4">🩺 原文案诊断</h4>
+	        <div class="diagnosis-list">
+	          <div class="diagnosis-item">
+	            <span class="diag-num">①</span>
+	            <div class="diag-content">
+	              <span class="diag-title">入口不清晰</span>
+	              <span class="diag-desc">二维码太小，用户找不到报名入口，流失第一步</span>
+	            </div>
+	          </div>
+	          <div class="diagnosis-item">
+	            <span class="diag-num">②</span>
+	            <div class="diag-content">
+	              <span class="diag-title">信息缺失</span>
+	              <span class="diag-desc">未说明时长 / 是否支持线上，直接遗失非本地嘉宾</span>
+	            </div>
+	          </div>
+	          <div class="diagnosis-item">
+	            <span class="diag-num">③</span>
+	            <div class="diag-content">
+	              <span class="diag-title">缺乏启发</span>
+	              <span class="diag-desc">仅提供 tag 无具体话题菜单，嘉宾不知道聊什么</span>
+	            </div>
+	          </div>
+	          <div class="diagnosis-item">
+	            <span class="diag-num">④</span>
+	            <div class="diag-content">
+	              <span class="diag-title">利益点弱</span>
+	              <span class="diag-desc">关键权益（现金、资源、曝光）未在视觉上突出强调</span>
+	            </div>
+	          </div>
+	        </div>
+	      </div>
+
+<div class="detail-chunk" style="padding-bottom:16px;">
+	        <h4 class="detail-h4">🎯 文案优化展示</h4>
+	        <div class="copy-showcase">
+	          <div class="copy-headline">30秒了解我们要做什么</div>
+	          <p class="copy-intro">这不是什么枯燥的学术汇报，这是一场关于未来的<span class="hl-kw">有偿「脑洞」局</span>。</p>
+	          <p>我们是 <span class="hl-accent">Pioneer Lab</span>，正在寻找各种背景的<span class="hl-kw">科技幻想家</span>。</p>
+	          <p>只要你对科技、科研或科幻有任何一点点「非分之想」，请立刻入局。</p>
+	          <p class="copy-quote">大胆的想象与严肃的探索，是同一枚硬币的两面。你的每一次发声，都值得被全世界听见，也值得回报。</p>
+
+	          <div class="copy-benefits">
+	            <div class="copy-benefit"><span class="benefit-icon">💰</span><span class="benefit-label">真给钱</span> — 不画大饼，入选即发津贴 + 年度现金大奖</div>
+	            <div class="copy-benefit"><span class="benefit-icon">🛋️</span><span class="benefit-label">超轻松</span> — i人友好，支持线上连线，可选纯音频/不露脸</div>
+	            <div class="copy-benefit"><span class="benefit-icon">📢</span><span class="benefit-label">大声量</span> — 专业内容制作 + 全网分发，穿透圈层</div>
+	            <div class="copy-benefit"><span class="benefit-icon">🔗</span><span class="benefit-label">强资源</span> — 直通先锋导师团，对接科学家/投资人/科幻作家</div>
+	          </div>
+
+	          <p class="copy-section-title">我们聊点什么？</p>
+	          <div class="copy-topics">
+	            <div class="copy-topic"><span class="topic-tag">脑洞流</span> 如果可以把意识上传到云端，我还会爱TA吗？</div>
+	            <div class="copy-topic"><span class="topic-tag">经历流</span> 文科生如何看待AI正在「杀死」我的专业？</div>
+	            <div class="copy-topic"><span class="topic-tag">自由麦</span> 任何不设限的科技狂想，你来定</div>
+	          </div>
+
+	          <p class="copy-footer-line">如果此刻心里有一丝波澜，那你就是我们要找的人！</p>
+	        </div>
+	      </div>
+
+    </div>
+    <div class="proj-div" style="border-top:3px solid #14B8A6;">
+      <span class="proj-div-num" style="color:#14B8A6;">06</span>
+      <span class="proj-div-cat">📱 内容运营</span>
+      <div class="proj-div-line"></div>
+      <span class="proj-div-title">C咖 · 新品棉片抖音挂车转化</span>
+    </div>
+
+    <!-- Project 06: C咖 棉片内容运营 -->
+    <div class="project-card fade-in-up" data-category="content">
+      <div class="project-card-inner" style="grid-template-columns: 1.3fr 1fr;">
+        <div class="project-media" style="background:var(--color-bg-alt);padding:12px;display:flex;align-items:center;justify-content:center;">
+          <video controls playsinline preload="metadata" poster="cka-cover.png" style="width:100%;height:100%;object-fit:contain;background:#000;max-height:450px;border-radius:var(--radius-lg);">
+            <source src="cka-video.mp4" type="video/mp4">
+            您的浏览器不支持视频播放
+          </video>
+        </div>
+        <div class="project-info">
+          <div class="project-data">
+            <div class="project-data-item">
+              <div class="project-data-num"><span class="highlight">300</span>%+</div>
+              <div class="project-data-label">GSV 超额达成</div>
+            </div>
+            <div class="project-data-item">
+              <div class="project-data-num"><span class="highlight">12</span>W</div>
+              <div class="project-data-label">单条爆款 GSV</div>
+            </div>
+            <div class="project-data-item">
+              <div class="project-data-num"><span class="highlight">200</span>W+</div>
+              <div class="project-data-label">单条播放量</div>
+            </div>
+          </div>
+          <div class="project-role">
+            <span class="project-role-tag">内容运营</span>
+            <span class="project-role-tag">媒介策略</span>
+          </div>
+          <h3 class="project-title">C咖 · 新品棉片 <span class="hl-accent">抖音挂车转化</span></h3>
+          <p class="project-brand">C咖 · 工作项目</p>
+          <p class="project-desc">
+            负责新品棉片抖音挂车内容转化。结合平台爆款文案结构，迭代 <span class="hl-kw">网感词 + 卖点</span> 的内容表达方式。通过竞品分析找到 <span class="hl-kw">「局部祛痘印」</span> 需求空位，将成分卖点转化为 <span class="hl-kw">痛点共鸣型文案</span>：「不想全脸刷酸的人终于找到替代方案」「只想淡掉这一颗痘印」。从 <span class="hl-kw">0 到 1</span> 跑通新品首批高转化内容模型，沉淀可复用的内容方法论。
+          </p>
+          <div class="project-highlights">
+            <div class="project-highlight"><span class="highlight-kw">🎯 需求空位</span>：发现「局部痘印」高频痛点，抢占新用户认知</div>
+            <div class="project-highlight"><span class="highlight-kw">📈 数据验证</span>：超 300% 完成 GSV KPI，单条爆款 GSV 12W</div>
+            <div class="project-highlight"><span class="highlight-kw">🔄 可复制模型</span>：沉淀内容方法论，后续迭代达人话术与转化链路</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Detail: 运营全案 -->
+    <div class="project-detail-box">
+      <div class="detail-tag">📋 运营全案</div>
+      
+      <div class="detail-chunk" style="padding-bottom:16px;">
+        <h4 class="detail-h4">🎯 策略洞察</h4>
+        <p>
+          通过 <span class="hl-kw">竞品分析 + 用户评论观察</span>，发现市面棉片多主打「美白」「补水」，但<span class="hl-accent">「局部痘印」</span>这一高频痛点无人解决。消费者不需要全脸美白，只想快速淡化局部痘印。
+        </p>
+        <p style="margin-top:8px;">
+          <span class="hl-kw">卖点重构</span>：美白 → <span class="hl-kw">局部祛痘印</span> · 结合异形膜布 → <span class="hl-kw">精准贴敷</span> · 文案策略 → <span class="hl-kw">痛点共鸣</span>
+        </p>
+      </div>
+      
+      <div class="detail-chunk" style="padding-bottom:16px;">
+        <h4 class="detail-h4">🔥 爆款四要素</h4>
+        <div class="strategy-grid">
+          <div class="strategy-item">
+            <span class="strategy-icon">🧩</span>
+            <span class="strategy-text"><span class="hl-kw">文案创新</span>：保留爆款底层框架（强痛点+视觉对比+快节奏），网感话术迭代</span>
+          </div>
+          <div class="strategy-item">
+            <span class="strategy-icon">🎯</span>
+            <span class="strategy-text"><span class="hl-kw">需求空位</span>：抢占「局部祛痘印」新认知赛道，避开美白红海</span>
+          </div>
+          <div class="strategy-item">
+            <span class="strategy-icon">📊</span>
+            <span class="strategy-text"><span class="hl-kw">数据驱动</span>：跟踪完播率/转化率/评论关键词，持续迭代优化</span>
+          </div>
+          <div class="strategy-item">
+            <span class="strategy-icon">👥</span>
+            <span class="strategy-text"><span class="hl-kw">达人筛选</span>：基于历史数据分层建联，达人矩阵总量 18 位，头部 live 图达人渗透率 33%</span>
+          </div>
+        </div>
+      </div>
+      
+
+    
+    <div class="proj-div" style="border-top:3px solid #1A1A1A;">
+      <span class="proj-div-num" style="color:#1A1A1A;">07</span>
+      <span class="proj-div-cat">📱 内容运营 · 深度写作</span>
+      <div class="proj-div-line"></div>
+      <span class="proj-div-title">「当女巫不再骑扫帚」— 深度文化批评</span>
+    </div>
+
+    <!-- Project 07: 当女巫不再骑扫帚 -->
+    <div class="project-card fade-in-up" data-category="content" style="background:#FAFAF8;border:1px solid rgba(26,26,26,0.1);font-family:'Georgia','Noto Sans SC','PingFang SC',serif;">
+      <div class="project-card-inner" style="grid-template-columns: 1fr 1.3fr;">
+        <div class="project-info" style="padding:32px;">
+          <p style="font-size:0.7rem;font-weight:600;letter-spacing:3px;color:rgba(26,26,26,0.35);text-transform:uppercase;margin-bottom:16px;">社会议题 · 深度写作</p>
+          <h3 class="project-title" style="font-size:1.5rem;color:#1A1A1A;margin-bottom:6px;">当"女巫"不再骑扫帚</h3>
+          <p style="font-size:0.92rem;font-style:italic;color:rgba(26,26,26,0.5);margin-bottom:20px;line-height:1.6;">从非洲的"坏女人"身上看文化与权力的伤口</p>
+          <div class="project-role">
+            <span class="project-role-tag" style="background:rgba(26,26,26,0.06);color:#1A1A1A;">内容策划</span>
+            <span class="project-role-tag" style="background:rgba(26,26,26,0.06);color:#1A1A1A;">深度写作</span>
+          </div>
+          <p class="project-brand" style="color:rgba(26,26,26,0.4);">个人写作项目</p>
+          <p class="project-desc" style="color:rgba(26,26,26,0.7);font-size:0.92rem;line-height:1.8;">
+            从非洲加纳北部"女巫营地"的现实切入，融合<span style="font-weight:700;color:#1A1A1A;">文化批评</span>、<span style="font-weight:700;color:#1A1A1A;">电影分析</span>与<span style="font-weight:700;color:#1A1A1A;">性别视角</span>的跨学科深度写作，探讨"变老/得病/身为女性"如何在社会偏见中被异化为"罪行"，并在诺莱坞影像叙事中寻找猎巫文化的合法性脚本。
+          </p>
+          <div style="border-top:1px solid rgba(26,26,26,0.08);padding-top:16px;">
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div style="font-size:0.88rem;color:rgba(26,26,26,0.7);line-height:1.6;">🌍 <span style="font-weight:700;color:#1A1A1A;">跨文化洞察</span>：加纳女巫营地现实课题，呈现文化与权力交织的创伤</div>
+              <div style="font-size:0.88rem;color:rgba(26,26,26,0.7);line-height:1.6;">🎞️ <span style="font-weight:700;color:#1A1A1A;">影像批评</span>：分析两部非洲女性导演电影，解构"女巫"形象的重新书写</div>
+              <div style="font-size:0.88rem;color:rgba(26,26,26,0.7);line-height:1.6;">✍️ <span style="font-weight:700;color:#1A1A1A;">深度叙事</span>：非虚构叙事与学术批评融合，实现可读性与思想性的平衡</div>
+            </div>
+          </div>
+        </div>
+        <div class="project-media" style="order: -1;background:#1A1A1A;display:flex;align-items:center;justify-content:center;">
+          <div style="text-align:center;padding:40px;color:#FAFAF8;">
+            <div style="font-size:0.7rem;font-weight:600;letter-spacing:3px;color:rgba(255,255,255,0.4);margin-bottom:20px;">社会议题 · 深度写作</div>
+            <div style="font-size:1.4rem;font-weight:700;line-height:1.4;margin-bottom:12px;">当"女巫"<br>不再骑扫帚</div>
+            <div style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.6;">从非洲的"坏女人"身上<br>看文化与权力的伤口</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Detail: 深度文章导览 -->
+    <div class="project-detail-box" style="background:#FAFAF8;border:1px solid rgba(26,26,26,0.1);border-top:none;font-family:'Georgia','Noto Sans SC','PingFang SC',serif;">
+
+      <div class="detail-chunk" style="border-bottom-color:rgba(26,26,26,0.08);padding:30px 0;">
+        <p style="font-size:1.4rem;font-weight:400;line-height:1.8;color:#1A1A1A;letter-spacing:0.3px;font-family:'Georgia','Noto Sans SC',serif;">
+          <span style="font-weight:600;">变老是一种罪吗？得病是一种罪吗？一种性别可能变成一种罪行标准吗？</span>
+        </p>
+        <p style="font-size:1.1rem;font-weight:400;line-height:1.8;color:rgba(26,26,26,0.75);margin-top:20px;padding-left:24px;border-left:3px solid #1A1A1A;font-style:italic;font-family:'Georgia','Noto Sans SC',serif;">
+          此时此刻，在地球的另一端，距离我们一万两千公里的加纳北部，正有一群被放逐的"坏女人"，被迫成为了这个答案里的活祭。
+        </p>
+        <div style="width:60px;height:1px;background:#1A1A1A;margin:32px 0 0;opacity:0.3;"></div>
+      </div>
+
+      <div class="detail-chunk" style="border-bottom-color:rgba(26,26,26,0.08);">
+        <p class="section-label" style="font-size:0.7rem;font-weight:600;letter-spacing:3px;color:rgba(26,26,26,0.35);text-transform:uppercase;margin-bottom:24px;">核心论点</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;">
+          <div style="border-top:2px solid #1A1A1A;padding:24px 0 0;">
+            <div style="font-size:0.7rem;font-weight:700;letter-spacing:2px;color:rgba(26,26,26,0.25);margin-bottom:12px;">01</div>
+            <p style="font-size:0.95rem;line-height:1.7;color:#1A1A1A;margin-bottom:12px;font-weight:500;">"相比物理上的牢笼，文化和心理上的脚链更加难以挣脱。她们画地为牢，在自由的土地上终身服刑。"</p>
+            <p style="font-size:0.82rem;color:rgba(26,26,26,0.5);line-height:1.6;">加纳北部"女巫营地"的悖论——没有围栏，没有大门，却没有一个女人选择离开。恐惧、内化的罪名与宗教威慑，构成了比任何高墙都更难打破的囚笼。</p>
+          </div>
+          <div style="border-top:2px solid #1A1A1A;padding:24px 0 0;">
+            <div style="font-size:0.7rem;font-weight:700;letter-spacing:2px;color:rgba(26,26,26,0.25);margin-bottom:12px;">02</div>
+            <p style="font-size:0.95rem;line-height:1.7;color:#1A1A1A;margin-bottom:12px;font-weight:500;">"银幕上的虚构与现实中的暴行，形成了一种可怕的互文——电影在为现实中的猎巫提供合法性脚本。"</p>
+            <p style="font-size:0.82rem;color:rgba(26,26,26,0.5);line-height:1.6;">诺莱坞（Nollywood）将古老的巫术恐惧与现代财富焦虑嫁接，用影像中的"猎巫奇观"消费公众恐惧，无意中为真实世界的暴力提供了叙事模板。</p>
+          </div>
+          <div style="border-top:2px solid #1A1A1A;padding:24px 0 0;">
+            <div style="font-size:0.7rem;font-weight:700;letter-spacing:2px;color:rgba(26,26,26,0.25);margin-bottom:12px;">03</div>
+            <p style="font-size:0.95rem;line-height:1.7;color:#1A1A1A;margin-bottom:12px;font-weight:500;">"在这个依然由文化和权力编织的罗网中，她们活着，本身就是一种无声的起义。"</p>
+            <p style="font-size:0.82rem;color:rgba(26,26,26,0.5);line-height:1.6;">从加纳的《反巫术法案》到非洲女性导演的镜头，从流亡营中"变老不是犯罪"的标语到 Shula 切断白色缎带的决绝——抵抗有很多种形态，而看见，是最初的一步。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-chunk" style="border-bottom-color:rgba(26,26,26,0.08);">
+        <h4 class="detail-h4" style="color:#1A1A1A;">🎞️ 影像批评：两部电影，两种"女巫"的重写</h4>
+        <div class="strategy-grid">
+          <div class="strategy-item" style="background:rgba(26,26,26,0.03);border-left-color:#1A1A1A;">
+            <span class="strategy-icon" style="font-size:0.85rem;color:rgba(26,26,26,0.5);">🎬</span>
+            <span class="strategy-text" style="color:rgba(26,26,26,0.7);font-size:0.88rem;"><span style="font-weight:700;color:#1A1A1A;">《uNomalanga and the Witch》</span> — Nomanzi Palesa Shongwe 导演<br>用护发油的触感与橙子的清香瓦解"女巫"的妖魔化想象。当女性掌握话语权，镜头不再是审判的工具。</span>
+          </div>
+          <div class="strategy-item" style="background:rgba(26,26,26,0.03);border-left-color:#1A1A1A;">
+            <span class="strategy-icon" style="font-size:0.85rem;color:rgba(26,26,26,0.5);">🎬</span>
+            <span class="strategy-text" style="color:rgba(26,26,26,0.7);font-size:0.88rem;"><span style="font-weight:700;color:#1A1A1A;">《I Am Not a Witch》</span> — Rungano Nyoni 导演<br>8 岁的 Shula 被系上白色缎带。最终，她主动选择了"变成山羊"的命运——这死亡并非失败，而是"替罪羊"终极的自我救赎。</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-chunk" style="border-bottom:none;">
+        <h4 class="detail-h4" style="color:#1A1A1A;">&nbsp;</h4>
+        <p style="text-align:center;font-size:0.85rem;color:rgba(26,26,26,0.4);margin-bottom:20px;letter-spacing:0.5px;">📩 对完整文章感兴趣？<a href="mailto:chenwengyingcwyy@gmail.com" style="color:#1A1A1A;font-weight:600;text-decoration:underline;">联系我</a></p>
+        <div class="skill-tags" style="margin-top:8px;">
+          <span class="skill-tag" style="background:#FAFAF8;border-color:rgba(26,26,26,0.15);color:#1A1A1A;">🌍 跨文化社会洞察</span>
+          <span class="skill-tag" style="background:#FAFAF8;border-color:rgba(26,26,26,0.15);color:#1A1A1A;">📖 非虚构叙事建构</span>
+          <span class="skill-tag" style="background:#FAFAF8;border-color:rgba(26,26,26,0.15);color:#1A1A1A;">🎞️ 影像文本分析</span>
+          <span class="skill-tag" style="background:#FAFAF8;border-color:rgba(26,26,26,0.15);color:#1A1A1A;">⚖️ 性别与权力批判</span>
+          <span class="skill-tag" style="background:#FAFAF8;border-color:rgba(26,26,26,0.15);color:#1A1A1A;">📚 多维信息整合</span>
+          <span class="skill-tag" style="background:#FAFAF8;border-color:rgba(26,26,26,0.15);color:#1A1A1A;">✍️ 深度内容写作</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-div" style="border-top:3px solid #6366F1;">
+      <span class="proj-div-num" style="color:#6366F1;">08</span>
+      <span class="proj-div-cat">🎨 品牌设计</span>
+      <div class="proj-div-line"></div>
+      <span class="proj-div-title">「Peak」Logo 重构 — VI 设计</span>
+    </div>
+
+    <!-- Project 08: Peak Logo -->
+    <div class="project-card fade-in-up" data-category="design">
+      <div class="project-card-inner" style="grid-template-columns: 1.3fr 1fr;">
+        <div class="project-media" style="padding:0;background:var(--color-bg-alt);display:flex;align-items:center;justify-content:center;">
+          <img src="peak-brand-1.png" alt="Peak 8个Logo设计方案" style="width:100%;height:100%;object-fit:contain;border-radius:var(--radius-lg);">
+        </div>
+        <div class="project-info">
+          <div class="project-data">
+            <div class="project-data-item" style="grid-column:1/-1;">
+              <div class="project-data-num"><span class="highlight">🥇 一等奖</span></div>
+              <div class="project-data-label">XJTLU(DS) · 2023 Logo 设计与品牌视觉传播大赛</div>
+            </div>
+          </div>
+          <div class="project-role">
+            <span class="project-role-tag">品牌设计</span>
+          </div>
+          <h3 class="project-title">「<span class="hl-kw">Peak</span>」Logo 重构 — <span class="hl-accent">VI 设计</span></h3>
+          <p class="project-brand">学术竞赛项目</p>
+          <p class="project-desc">
+            从品牌核心价值出发，对 Peak 进行 <span class="hl-kw">Logo 重构</span> 与 <span class="hl-kw">视觉识别系统设计</span>。重新定义 Logo 的图形语言与品牌含义，并延展至名片、包装、周边等 <span class="hl-kw">全场景应用体系</span>，完成从品牌策略到视觉落地的完整设计闭环。
+          </p>
+          <div class="project-highlights">
+            <div class="project-highlight"><span class="highlight-kw">🎯 品牌策略先行</span>：从品牌核心价值推导视觉方向，而非凭空设计</div>
+            <div class="project-highlight"><span class="highlight-kw">🔷 Logo 语言重构</span>：重新定义图形符号与品牌含义的对应关系</div>
+            <div class="project-highlight"><span class="highlight-kw">📐 全场景延展</span>：名片 · 包装 · 周边 · 线上应用，覆盖完整触点</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Detail: 设计全案 -->
+    <div class="project-detail-box">
+      <div class="detail-tag">📋 设计全案</div>
+
+      <div class="detail-chunk" style="padding-bottom:16px;">
+        <h4 class="detail-h4">🎯 设计理念</h4>
+        <p style="margin-bottom:4px;">
+          <span class="hl-accent">挑战</span>：Peak 作为中国领先运动品牌，面临 Nike/Adidas 等国际巨头与 Anta/Li-Ning 等本土对手的双重竞争，视觉形象亟需升级以匹配市场地位。
+          <span class="hl-accent">策略</span>：并非单一 Logo 重塑，而是针对 <span class="hl-kw">8 个差异化受众群体</span>（从专业运动员到年轻潮流消费者）分别设计适配的 Logo 变体——在保持品牌核心识别度的前提下，通过字形、线条粗细、色彩倾向的微调，实现<span class="hl-kw">「一个品牌，多副面孔」</span>的视觉策略。
+          <span class="hl-accent">交付</span>：建立完整的 VI 规范体系，确保 8 套 Logo 变体在信纸、信封、名片、包装等全触点场景中保持一致性的品牌体验。
+        </p>
+      </div>
+
+      <div class="detail-chunk" style="padding-top:0;border-bottom:none;">
+        <h4 class="detail-h4">🖼️ 设计方案展示</h4>
+
+        <div class="peak-sub-label">🎯 8 个 Logo 总览</div>
+        <div style="max-width:25%;margin:0 auto;">
+          <img src="Peak12.png" style="width:100%;display:block;border-radius:5px;">
+        </div>
+
+        <div class="peak-sub-label" style="margin-top:12px;">📐 场景应用</div>
+        <div class="peak-apps">
+          <div class="peak-app-item">
+            <img src="peak3.png" style="width:100%;display:block;border-radius:5px;">
+            <span class="dgrid-label">信纸设计（首页）</span>
+          </div>
+          <div class="peak-app-item">
+            <img src="peak4.png" style="width:100%;display:block;border-radius:5px;">
+            <span class="dgrid-label">信纸设计（续页）</span>
+          </div>
+          <div class="peak-app-item">
+            <img src="peak5.png" style="width:100%;display:block;border-radius:5px;">
+            <span class="dgrid-label">信封设计（正反面）</span>
+          </div>
+          <div class="peak-app-item">
+            <img src="peak6.png" style="width:100%;display:block;border-radius:5px;">
+            <span class="dgrid-label">名片设计</span>
+          </div>
+          <div class="peak-app-item">
+            <img src="peak7.png" style="width:100%;display:block;border-radius:5px;">
+            <span class="dgrid-label">包装盒与手提袋</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-footer">
+        <span>📩 对完整设计全案感兴趣？<a href="mailto:chenwengyingcwyy@gmail.com" style="color:var(--color-primary);font-weight:600;text-decoration:underline;">联系我</a></span>
+      </div>
+    </div>
+    
+    <div class="proj-div" style="border-top:3px solid #EC4899;">
+      <span class="proj-div-num" style="color:#EC4899;">09</span>
+      <span class="proj-div-cat">🎨 品牌设计</span>
+      <div class="proj-div-line"></div>
+      <span class="proj-div-title">品牌活动海报与 Banner 设计</span>
+    </div>
+
+    <!-- Project 09: 活动海报设计 -->
+    <div class="project-card fade-in-up" data-category="design">
+      <div class="project-card-inner">
+        <div class="project-media" style="background:var(--color-bg-alt);padding:24px;display:flex;align-items:center;justify-content:center;">
+          <img src="poster-banner.png" alt="Banner设计" style="width:100%;display:block;border-radius:8px;max-width:85%;">
+        </div>
+        <div class="project-info">
+          <div class="project-role">
+            <span class="project-role-tag">平面设计</span>
+          </div>
+          <h3 class="project-title"><span class="hl-kw">品牌活动海报</span>与 <span class="hl-accent">Banner 设计</span></h3>
+          <p class="project-brand">兼职项目</p>
+          <p class="project-desc">
+            为活动、主页提供 <span class="hl-kw">海报设计</span> 与 <span class="hl-kw">Banner 设计</span> 支持，涵盖视觉构图、色彩搭配与信息层级排版。确保品牌调性统一，适配不同活动场景与媒介尺寸。
+          </p>
+          <div class="project-highlights">
+            <div class="project-highlight"><span class="highlight-kw">🎯 场景适配</span>：从活动海报到官网 Banner，多尺寸多媒介灵活输出</div>
+            <div class="project-highlight"><span class="highlight-kw">🎨 视觉统一</span>：品牌调性精准把控，不同场景下保持一致的视觉语言</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Detail: 设计作品 -->
+    <div class="project-detail-box">
+      <div class="detail-tag">📋 设计作品</div>
+      
+      <div class="detail-chunk" style="padding-bottom:16px;">
+        <h4 class="detail-h4">🖼️ 海报展示</h4>
+        <div class="poster-showcase">
+          <div class="poster-item">
+            <img src="poster-1.jpg" style="width:100%;display:block;border-radius:5px;">
+          </div>
+          <div class="poster-item">
+            <img src="poster-2.jpg" style="width:100%;display:block;border-radius:5px;">
+          </div>
+          <div class="poster-item">
+            <img src="poster-3.jpg" style="width:100%;display:block;border-radius:5px;">
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="proj-div" style="border-top:3px solid #10B981;">
+      <span class="proj-div-num" style="color:#10B981;">10</span>
+      <span class="proj-div-cat">📋 营销策划</span>
+      <div class="proj-div-line"></div>
+      <span class="proj-div-title">「看见彼此」— 喜茶公益营销</span>
+    </div>
+
+    <!-- Project 10: 喜茶 -->
+    <div class="project-card fade-in-up" data-category="marketing">
+      <div class="project-card-inner">
+        <div class="project-media" style="background:var(--color-bg-alt);padding:0;display:flex;align-items:center;justify-content:center;">
+          <img src="heytea-4.png" alt="看见彼此整体视觉方案" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-lg);">
+        </div>
+        <div class="project-info">
+          <div class="project-data">
+            <div class="project-data-item" style="grid-column:1/-1;">
+              <div class="project-data-num"><span class="highlight">🥇 一等奖</span></div>
+              <div class="project-data-label">HSS 学院 · 2022 创意营销赛</div>
+            </div>
+          </div>
+          <div class="project-role">
+            <span class="project-role-tag">营销策划</span>
+            <span class="project-role-tag">视觉设计</span>
+          </div>
+          <h3 class="project-title">「<span class="hl-kw">看见彼此</span> / See Each Other」— 喜茶公益营销</h3>
+          <p class="project-brand">喜茶 HEYTEA · 校园营销创意比赛</p>
+          <p class="project-desc">
+            以 <span class="hl-kw">「奶茶 = 情感表达载体」</span> 为核心洞察，围绕红（浪漫）、蓝（友情）、绿（亲情）<span class="hl-kw">三色情感系统</span>，构建了一套 <span class="hl-kw">产品包装 × 互动小程序 × 公益行动</span> 的整合营销闭环。<span class="hl-accent">2022 年疫情背景下</span>，用户购买限定包装饮品，扫码进入「喜茶 Chat」小程序——<span class="hl-kw">一次消费 = 情感表达 + 心理关怀 + 社会价值</span>。
+          </p>
+          <div class="project-highlights">
+            <div class="project-highlight"><span class="highlight-kw">洞察驱动</span>：捕捉疫情社交孤独感，奶茶=情感连接媒介</div>
+            <div class="project-highlight"><span class="highlight-kw">三色情感系统</span>：红·浪漫 / 蓝·友情 / 绿·亲情，覆盖全场景社交需求</div>
+            <div class="project-highlight"><span class="highlight-kw">内容运营</span>：官方日更温暖故事 + KOL 入驻，构建社区温度</div>
+            <div class="project-highlight"><span class="highlight-kw">O2O 整合</span>：限定包装 → 小程序社区 → 公益行动，消费即参与</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Detail: 全案解析 -->
+    <div class="project-detail-box">
+      <div class="detail-tag">📋 全案解析</div>
+      
+      <div class="detail-chunk">
+        <h4 class="detail-h4">🎯 疫情之下的品牌温度</h4>
+        <p>
+          <span class="hl-accent">2022 年</span>，疫情隔离让年轻人的社交需求与心理焦虑同步上升。
+          项目以 <span class="hl-kw">「奶茶 = 情感表达载体」</span> 为原点，将一次消费重新定义为——
+          <span class="hl-kw">一杯奶茶 = 情感表达 + 心理关怀 + 社会公益</span>。
+        </p>
+      </div>
+      
+      <div class="detail-chunk">
+        <h4 class="detail-h4">🔄 用户行为与价值闭环</h4>
+        <div class="detail-flow">
+          <div class="dflow-step">
+            <div class="dflow-icon">🧋</div>
+            <div class="dflow-title">购买限定包装</div>
+            <div class="dflow-sub">获红/蓝/绿三色情感包装</div>
+          </div>
+          <div class="dflow-arrow">→</div>
+          <div class="dflow-step dflow-highlight">
+            <div class="dflow-icon">📱</div>
+            <div class="dflow-title">扫码</div>
+            <div class="dflow-sub">价值在此刻生产</div>
+          </div>
+          <div class="dflow-branch">
+            <div class="branch-line"></div>
+            <div class="branch-items">
+              <div class="branch-item">
+                <div class="branch-icon">💰</div>
+                <div class="branch-text">喜茶出资</div>
+              </div>
+              <div class="branch-arrow2">⇩</div>
+              <div class="branch-outcomes">
+                <div class="branch-outcome">
+                  <span class="branch-tag tag-mental">🧠 线上心理资源</span>
+                </div>
+                <div class="branch-outcome">
+                  <span class="branch-tag tag-material">📦 线下物资捐赠</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="chat-desc">
+          <span class="hl-kw">「喜茶 Chat」</span> 小程序是本次战役的核心交互载体。<span class="hl-accent">疫情隔离期间</span>，它承载了三大功能：
+          <span class="hl-kw">① 情感连接</span> —— 用户生成专属情感卡片，传递对家人朋友的牵挂；
+          <span class="hl-kw">② 社区运营</span> —— 官方每日更新温暖故事、邀请 KOL 入驻带动话题讨论，缓解隔离焦虑；
+          <span class="hl-kw">③ 价值转化</span> —— 每一次扫码互动同步触发喜茶出资，转化为线上心理健康资源与线下抗疫物资。
+          让小程序不止是工具，更是疫情期间的<span class="hl-kw">情感缓冲区</span>。
+        </div>
+      </div>
+      
+      <div class="detail-chunk">
+        <h4 class="detail-h4">🖼️ 视觉方案展示</h4>
+        <div style="display:flex;gap:24px;flex-wrap:wrap;justify-content:center;">
+          <div style="flex:1;min-width:280px;">
+            <div class="detail-section-label">🎨 三色情感包装</div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <div style="flex:2;min-width:200px;">
+                <img src="heytea-1.png" alt="三色包装合集" style="width:100%;display:block;border-radius:6px;">
+                <span class="dgrid-label" style="display:block;margin-top:6px;">三色包装全览 · 红（浪漫）蓝（友情）绿（亲情）</span>
+              </div>
+              <div style="flex:1;min-width:120px;">
+                <img src="heytea-5.png" alt="蓝色包装" style="width:100%;display:block;border-radius:6px;">
+                <span class="dgrid-label" style="display:block;margin-top:6px;">蓝色 · 友情主题限定包装</span>
+              </div>
+            </div>
+          </div>
+          <div style="flex:0 1 300px;">
+            <div class="detail-section-label">💡 公益价值生产机制</div>
+            <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+              <div style="flex:0 1 180px;">
+                <img src="heytea-2.png" alt="公益价值链路" style="width:100%;display:block;border-radius:8px;box-shadow:var(--shadow-sm);">
+              </div>
+              <div style="flex:0 1 100px;display:flex;flex-direction:column;align-items:center;gap:6px;">
+                <img src="heytea-3.png" alt="品牌标识" style="width:60%;display:block;border-radius:6px;">
+                <span class="dgrid-label" style="text-align:center;">品牌标识</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </div>
+    </section>
+
+<!-- ===== Skills ===== -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-tag">Skills</span>
+      <h2 class="section-title">技能矩阵</h2>
+      <p class="section-subtitle">从视频制作到AI创作，多维度技能覆盖</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skills-category fade-in-up">
+        <div class="skills-cat-title"><span class="emoji">🎬</span> 视频制作</div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>Premiere Pro</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>DaVinci Resolve</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>剪映</span><span>90%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill accent" data-width="90"></div></div>
+        </div>
+      </div>
+      <div class="skills-category fade-in-up">
+        <div class="skills-cat-title"><span class="emoji">🎨</span> 设计工具</div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>Ai (Illustrator)</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="70"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>Canva</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill accent" data-width="85"></div></div>
+        </div>
+      </div>
+      <div class="skills-category fade-in-up">
+        <div class="skills-cat-title"><span class="emoji">🤖</span> AIGC</div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>Midjourney (MJ)</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>Stable Diffusion</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="70"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>Nanobanana</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill accent" data-width="75"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>Claude Code</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="60"></div></div>
+        </div>
+      </div>
+      <div class="skills-category fade-in-up">
+        <div class="skills-cat-title"><span class="emoji">📊</span> 数据分析</div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>八爪鱼数据采集</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill accent" data-width="75"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>SPSS</span><span>65%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="65"></div></div>
+        </div>
+      </div>
+      <div class="skills-category fade-in-up">
+        <div class="skills-cat-title"><span class="emoji">📐</span> 排版</div>
+        <div class="skill-item">
+          <div class="skill-item-header"><span>秀米编辑器</span><span>90%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill accent" data-width="90"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">Chloe<span style="color:var(--color-white);"> Chen</span></a>
+        <p>期待与你一起创造有意义的内容</p>
+        <button class="footer-cta" onclick="window.location.href='mailto:chenwengyingcwyy@gmail.com'">
+          📩 期待与你聊聊
+        </button>
+      </div>
+      <div>
+        <h4 class="footer-title">快速导航</h4>
+        <div class="footer-links">
+          <a href="#about">关于我</a>
+          <a href="#projects">项目作品</a>
+          <a href="#skills">技能</a>
+
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-title">联系方式</h4>
+        <a href="tel:+8617715393573" class="footer-contact-item">
+          <span class="icon">📞</span> +86 177-1539-3573
+        </a>
+        <a href="mailto:chenwengyingcwyy@gmail.com" class="footer-contact-item">
+          <span class="icon">✉️</span> chenwengyingcwyy@gmail.com
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 陈文赢 Chloe Chen
+    </div>
+  </div>
+
+
+
+	      <div cla</footer>
+
+<!-- ===== JavaScript ===== -->
+<script>
+(function() {
+  'use strict';
+
+  // --- Navigation scroll effect ---
+  const navbar = document.getElementById('navbar');
+  let lastScroll = 0;
+  window.addEventListener('scroll', function() {
+    const y = window.scrollY;
+    navbar.classList.toggle('scrolled', y > 60);
+    lastScroll = y;
+  }, { passive: true });
+
+  // --- Mobile nav toggle ---
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function() {
+    navToggle.classList.toggle('active');
+    navLinks.classList.toggle('open');
+  });
+  // Close nav on link click
+  navLinks.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      navToggle.classList.remove('active');
+      navLinks.classList.remove('open');
+    });
+  });
+
+  // --- Intersection Observer for fade-in animations ---
+  const fadeElements = document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right, .fade-in-up');
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        // If it has stagger children, set custom property for delay
+        if (entry.target.classList.contains('stagger-children')) {
+          entry.target.querySelectorAll('> *').forEach(function(child, i) {
+            child.style.setProperty('--i', i);
+          });
+        }
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  fadeElements.forEach(function(el) { observer.observe(el); });
+
+  // --- Skill bar animation ---
+  const skillBars = document.querySelectorAll('.skill-bar-fill');
+  const barObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        const bar = entry.target;
+        const width = bar.getAttribute('data-width');
+        if (width) {
+          bar.style.width = width + '%';
+        }
+        barObserver.unobserve(bar);
+      }
+    });
+  }, { threshold: 0.3 });
+  skillBars.forEach(function(bar) { barObserver.observe(bar); });
+
+  // --- Hero stats count-up ---
+  function animateCounter(el) {
+    const target = parseInt(el.getAttribute('data-target'), 10);
+    if (isNaN(target)) return;
+    const duration = 1200;
+    const startTime = performance.now();
+    function update(currentTime) {
+      const elapsed = currentTime - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      // Ease out quad
+      const eased = 1 - (1 - progress) * (1 - progress);
+      const current = Math.floor(eased * target);
+      el.textContent = current;
+      if (progress < 1) {
+        requestAnimationFrame(update);
+      } else {
+        el.textContent = target;
+      }
+    }
+    requestAnimationFrame(update);
+  }
+
+
+
+  // --- Active nav link highlight on scroll ---
+  const sections = document.querySelectorAll('section[id], footer[id]');
+  const navAnchors = navLinks.querySelectorAll('a');
+  function updateActiveNav() {
+    let current = '';
+    const scrollY = window.scrollY + 120;
+    sections.forEach(function(section) {
+      const top = section.offsetTop;
+      const height = section.offsetHeight;
+      if (scrollY >= top && scrollY < top + height) {
+        current = section.getAttribute('id');
+      }
+    });
+    navAnchors.forEach(function(a) {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+  updateActiveNav();
+
+  // --- Smooth scroll for all anchor links (fallback) ---
+  document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      const href = a.getAttribute('href');
+      if (href === '#') return;
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+})();
+
+  // --- Project filter: scroll to category (no hiding) ---
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const allCards = document.querySelectorAll('.project-card');
+
+  filterBtns.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      filterBtns.forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+
+      // Remove 'all' hidden state if previously applied
+      allCards.forEach(function(card) {
+        card.classList.remove('hidden');
+        var next = card.nextElementSibling;
+        while (next && next.classList.contains('project-detail-box')) {
+          next.classList.remove('hidden');
+          next = next.nextElementSibling;
+        }
+      });
+
+      // Scroll to first matching project
+      var filter = btn.getAttribute('data-filter');
+      if (filter === 'all') {
+        document.getElementById('projects').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+      var firstMatch = null;
+      allCards.forEach(function(card) {
+        var match = (card.getAttribute('data-category') || '').split(' ').includes(filter);
+        if (match && !firstMatch) firstMatch = card;
+      });
+      if (firstMatch) {
+        setTimeout(function() {
+          firstMatch.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 100);
+      }
+    });
+  });
+  
+
+
+
+  // --- Sticky filter shrink ---
+  var filterBar = document.getElementById('projectFilter');
+  if (filterBar) {
+    var filterTop = filterBar.offsetTop;
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > filterTop + 60) {
+        filterBar.classList.add('scrolled');
+      } else {
+        filterBar.classList.remove('scrolled');
+      }
+    });
+  }
+  
+</script>
+
+</body>
+</html>
